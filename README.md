@@ -41,3 +41,7 @@ Each plan defines 90-day outputs, weekly actions, acceptance criteria, and kill 
 ## Public Boundary
 
 Keep private life histories, raw chats, credentials, private repository scans, and user-specific evidence in private storage and outside this repository.
+
+## License
+
+**MIT + No Claude (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** — see [`LICENSE`](LICENSE). Excludes Anthropic, PBC, Claude, Claude Code, and associated crawlers/proxies.
